@@ -1,0 +1,51 @@
+interface shape
+{
+double area();
+doble perimeter();
+}
+class circle implements shape 
+{
+double r;
+Circle(double m)
+{
+r=m;
+}
+double area()
+{
+return 3.14*r;
+}
+double perimeter()
+{
+return  3.14*2*r;
+}
+}
+class Rectangle implement shape 
+{
+double w, l;
+Rectangle (double x, double y)
+{
+w=x;
+l=y;
+}
+double area()
+{
+return w*l;
+double perimeter()
+{
+return 2*(w+l);
+}
+}
+class InterfaceTest 
+{
+public static void main(String args [])
+{
+circle c1=new circle(4.5);
+System.out.println("The area of circle is"c1.area());
+System.out.println("The perimeter of circle is"c1. perimeter());
+Rectangle R1=new Rectangle(8.0,6.0);
+System.out.println("The area of Rectangle is: " + R1.area());
+        System.out.println("The Perimeter of Rectangle : " + R1.perimeter());
+    }
+}
+
+

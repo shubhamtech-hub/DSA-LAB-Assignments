@@ -1,0 +1,30 @@
+interface petrol_car
+{
+void drive ();
+void petrol_ckt();
+}
+interface cng_car
+{
+void drive();
+void cng_ckt();
+}
+class Hybrid_car implements petrol_car,cng_car
+{
+System.out.println("we are driving hybrid car");
+}
+void petrol_ckt()
+{
+System.out.println("we are using petrol kit in my hybrid car");
+}
+void cng_ckt()
+System.out.println("we are using car kit in my  hybrid car");
+class  MainTest
+{
+ public static void main (String args[])
+{
+Hybrid.car car= new Hybrid car;
+car.drive();
+car.petrol_ckt();
+car.cng_ckt();
+}
+}
